@@ -195,7 +195,7 @@ Use the button in the Quick Start section.
 
 ---
 
-*Bloons TD 6 · Updated 2026-12-04 · Shared under the MIT License*
+*Bloons TD 6 · Updated 2026-12-05 · Shared under the MIT License*
 
 
-Updated 2026-12-04.
+Updated 2026-12-05.
